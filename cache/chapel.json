@@ -57,17 +57,6 @@
   {
     "venue_key": "chapel",
     "venue_name": "The Chapel",
-    "title": "Petty Theft",
-    "start": "2026-11-28T21:00:00-08:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/Petty-Theft/705785?afflky=TheChapel",
-    "description": "at The Chapel\nGenre: Tribute Act",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "705785"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
     "title": "GAURI B: YEARS IN THE BREAKING",
     "start": "2026-12-01T20:00:00-08:00",
     "end": null,
@@ -163,5 +152,16 @@
     "description": "Ramones X\nwith Supporting Talent: Living Eyes\nat The Chapel\nGenre: Punk",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "705091"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
+    "title": "RAMONES X",
+    "start": "2026-12-20T20:30:00-08:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/ramones-x/705863?afflky=TheChapel",
+    "description": "Ramones X\nwith Supporting Talent: Living Eyes\nat The Chapel\nGenre: Punk",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "705863"
   }
 ]
