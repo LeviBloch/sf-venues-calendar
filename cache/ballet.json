@@ -2,28 +2,6 @@
   {
     "venue_key": "ballet",
     "venue_name": "SF Ballet",
-    "title": "Tiny Dances: Swan Lake",
-    "start": "2026-11-07T19:30:00-08:00",
-    "end": null,
-    "url": "https://www.sfballet.org/productions/tiny-dances/5961/",
-    "description": "11:00 AM\nDefault curtain: 7:30 PM — click through for exact showtimes.",
-    "location": "War Memorial Opera House, 301 Van Ness Ave, San Francisco, CA 94102",
-    "source_uid": "Tiny Dances: Swan Lake|2026-11-07"
-  },
-  {
-    "venue_key": "ballet",
-    "venue_name": "SF Ballet",
-    "title": "Tiny Dances: Swan Lake",
-    "start": "2026-11-08T19:30:00-08:00",
-    "end": null,
-    "url": "https://www.sfballet.org/productions/tiny-dances/5963/",
-    "description": "11:00 AM\nDefault curtain: 7:30 PM — click through for exact showtimes.",
-    "location": "War Memorial Opera House, 301 Van Ness Ave, San Francisco, CA 94102",
-    "source_uid": "Tiny Dances: Swan Lake|2026-11-08"
-  },
-  {
-    "venue_key": "ballet",
-    "venue_name": "SF Ballet",
     "title": "Nutcracker",
     "start": "2026-12-04T19:30:00-08:00",
     "end": null,
@@ -189,17 +167,6 @@
   {
     "venue_key": "ballet",
     "venue_name": "SF Ballet",
-    "title": "Family Dance Along",
-    "start": "2026-12-20T19:30:00-08:00",
-    "end": null,
-    "url": "https://www.sfballet.org/productions/family-dance-along/5993/",
-    "description": "9:30 AM\nDefault curtain: 7:30 PM — click through for exact showtimes.",
-    "location": "War Memorial Opera House, 301 Van Ness Ave, San Francisco, CA 94102",
-    "source_uid": "Family Dance Along|2026-12-20"
-  },
-  {
-    "venue_key": "ballet",
-    "venue_name": "SF Ballet",
     "title": "Nutcracker",
     "start": "2026-12-20T19:30:00-08:00",
     "end": null,
@@ -207,6 +174,17 @@
     "description": "2:00 PM\nDefault curtain: 7:30 PM — click through for exact showtimes.",
     "location": "War Memorial Opera House, 301 Van Ness Ave, San Francisco, CA 94102",
     "source_uid": "Nutcracker|2026-12-20"
+  },
+  {
+    "venue_key": "ballet",
+    "venue_name": "SF Ballet",
+    "title": "Dance Alongs",
+    "start": "2026-12-20T19:30:00-08:00",
+    "end": null,
+    "url": "https://www.sfballet.org/productions/dance-alongs/",
+    "description": "Default curtain: 7:30 PM — click through for exact showtimes.",
+    "location": "War Memorial Opera House, 301 Van Ness Ave, San Francisco, CA 94102",
+    "source_uid": "dance-alongs|2026-12-20"
   },
   {
     "venue_key": "ballet",
@@ -277,13 +255,13 @@
   {
     "venue_key": "ballet",
     "venue_name": "SF Ballet",
-    "title": "2027 OPENING NIGHT GALA",
+    "title": "2027 OPENING NIGHT GALA PERFORMANCE",
     "start": "2027-01-14T19:30:00-08:00",
     "end": null,
     "url": "https://www.sfballet.org/productions/gala-performance/6008/",
     "description": "8:00 PM\nDefault curtain: 7:30 PM — click through for exact showtimes.",
     "location": "War Memorial Opera House, 301 Van Ness Ave, San Francisco, CA 94102",
-    "source_uid": "2027 OPENING NIGHT GALA|2027-01-14"
+    "source_uid": "2027 OPENING NIGHT GALA PERFORMANCE|2027-01-14"
   },
   {
     "venue_key": "ballet",
@@ -310,17 +288,6 @@
   {
     "venue_key": "ballet",
     "venue_name": "SF Ballet",
-    "title": "Family Dance Along",
-    "start": "2027-01-31T19:30:00-08:00",
-    "end": null,
-    "url": "https://www.sfballet.org/productions/family-dance-along/6009/",
-    "description": "10:30 AM\nDefault curtain: 7:30 PM — click through for exact showtimes.",
-    "location": "War Memorial Opera House, 301 Van Ness Ave, San Francisco, CA 94102",
-    "source_uid": "Family Dance Along|2027-01-31"
-  },
-  {
-    "venue_key": "ballet",
-    "venue_name": "SF Ballet",
     "title": "The Sleeping Beauty",
     "start": "2027-01-31T19:30:00-08:00",
     "end": null,
@@ -328,6 +295,17 @@
     "description": "2:00 PM\nDefault curtain: 7:30 PM — click through for exact showtimes.",
     "location": "War Memorial Opera House, 301 Van Ness Ave, San Francisco, CA 94102",
     "source_uid": "The Sleeping Beauty|2027-01-31"
+  },
+  {
+    "venue_key": "ballet",
+    "venue_name": "SF Ballet",
+    "title": "Dance Alongs",
+    "start": "2027-01-31T19:30:00-08:00",
+    "end": null,
+    "url": "https://www.sfballet.org/productions/dance-alongs/",
+    "description": "Default curtain: 7:30 PM — click through for exact showtimes.",
+    "location": "War Memorial Opera House, 301 Van Ness Ave, San Francisco, CA 94102",
+    "source_uid": "dance-alongs|2027-01-31"
   },
   {
     "venue_key": "ballet",
