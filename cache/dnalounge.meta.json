@@ -1,6 +1,6 @@
 {
   "last_success": "2026-12-01T20:22:56.683374-08:00",
-  "last_error": "HTTPSConnectionPool(host='www.dnalounge.com', port=443): Max retries exceeded with url: /calendar/dnalounge.ics (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dnalounge.com', port=443) at 0x74bb37a24e00>, 'Connection to www.dnalounge.com timed out. (connect timeout=20)'))",
-  "error_count": 4,
-  "last_attempt": "2026-12-05T08:20:02.859696-08:00"
+  "last_error": "HTTPSConnectionPool(host='www.dnalounge.com', port=443): Max retries exceeded with url: /calendar/dnalounge.ics (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dnalounge.com', port=443) at 0x763d33ac91c0>, 'Connection to www.dnalounge.com timed out. (connect timeout=20)'))",
+  "error_count": 5,
+  "last_attempt": "2026-12-05T16:57:07.854601-08:00"
 }
