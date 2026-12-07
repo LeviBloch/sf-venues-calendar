@@ -1,5 +1,5 @@
 {
-  "last_error": "All extraction strategies failed for SFJAZZ at https://www.sfjazz.org/tickets/calendar/. HTML=44792 bytes, JSON XHRs=0, all XHRs=15. Debug artifact: debug/sfjazz.html",
-  "error_count": 359,
-  "last_attempt": "2026-12-06T08:21:42.755749-08:00"
+  "last_error": "All extraction strategies failed for SFJAZZ at https://www.sfjazz.org/tickets/calendar/. HTML=117651 bytes, JSON XHRs=5, all XHRs=138. Debug artifact: debug/sfjazz.html",
+  "error_count": 360,
+  "last_attempt": "2026-12-06T17:11:04.891772-08:00"
 }
