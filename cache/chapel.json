@@ -2,6 +2,17 @@
   {
     "venue_key": "chapel",
     "venue_name": "The Chapel",
+    "title": "Brainstory and Pearl & The Oysters",
+    "start": "2027-02-26T21:00:00-08:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/brainstory-and-pearl-and-the-oysters/712994?afflky=TheChapel",
+    "description": "Brainstory, Pearl & The Oysters\nat The Chapel\nGenre: Alternative",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "712994"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
     "title": "The Felice Brothers",
     "start": "2027-05-16T20:00:00-07:00",
     "end": null,
@@ -42,17 +53,6 @@
     "description": "The Sun Ra Arkestra\nat The Chapel\nGenre: Jazz",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "713260"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "Karen y Los Remedios",
-    "start": "2027-03-26T21:00:00-07:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/karen-y-los-remedios/712484?afflky=TheChapel",
-    "description": "at The Chapel\nGenre: Latin",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "712484"
   },
   {
     "venue_key": "chapel",
