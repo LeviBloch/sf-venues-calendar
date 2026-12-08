@@ -2,6 +2,39 @@
   {
     "venue_key": "chapel",
     "venue_name": "The Chapel",
+    "title": "Delicate Steve",
+    "start": "2027-03-24T20:00:00-07:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/delicate-steve/712209?afflky=TheChapel",
+    "description": "at The Chapel\nGenre: Indie",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "712209"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
+    "title": "Robert Lester Folsom: Music and Dreams 50th Anniversary Tour",
+    "start": "2027-04-09T21:00:00-07:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/robert-lester-folsom-music-and-dreams-50th-anniversary-tour/712397?afflky=TheChapel",
+    "description": "Robert Lester Folsom\nwith Supporting Talent: Alex Amen\nat The Chapel\nGenre: Folk",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "712397"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
+    "title": "Gatta Morta",
+    "start": "2027-02-16T20:00:00-08:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/gatta-morta/713887?afflky=TheChapel",
+    "description": "at The Chapel\nGenre: Alternative",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "713887"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
     "title": "Brainstory and Pearl & The Oysters",
     "start": "2027-02-26T21:00:00-08:00",
     "end": null,
@@ -20,50 +53,6 @@
     "description": "at The Chapel\nGenre: Americana",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "712216"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "Victor Jones",
-    "start": "2027-03-27T21:00:00-07:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/victor-jones/713004?afflky=TheChapel",
-    "description": "at The Chapel\nGenre: Alternative",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "713004"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "SUN RA ARKESTRA",
-    "start": "2027-02-20T20:30:00-08:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/sun-ra-arkestra/713261?afflky=TheChapel",
-    "description": "The Sun Ra Arkestra\nat The Chapel\nGenre: Jazz",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "713261"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "SUN RA ARKESTRA",
-    "start": "2027-02-19T20:30:00-08:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/sun-ra-arkestra/713260?afflky=TheChapel",
-    "description": "The Sun Ra Arkestra\nat The Chapel\nGenre: Jazz",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "713260"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "Buck Meek",
-    "start": "2026-12-07T20:00:00-08:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/buck-meek/681148?afflky=TheChapel",
-    "description": "with Supporting Talent: Kisser\nat The Chapel\nGenre: Indie",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "681148"
   },
   {
     "venue_key": "chapel",
@@ -163,5 +152,16 @@
     "description": "Bud E. Luv\nwith Supporting Talent: Lady OFLO\nat The Chapel\nGenre: Classic Rock",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "710438"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
+    "title": "Chuck Prophet",
+    "start": "2026-12-26T20:00:00-08:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/chuck-prophet/706760?afflky=TheChapel",
+    "description": "with Supporting Talent: Kelly McFarling\nat The Chapel\nGenre: Alternative",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "706760"
   }
 ]
