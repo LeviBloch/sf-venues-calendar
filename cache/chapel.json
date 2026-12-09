@@ -2,6 +2,28 @@
   {
     "venue_key": "chapel",
     "venue_name": "The Chapel",
+    "title": "Gyedu-Blay Ambolley",
+    "start": "2027-04-03T21:00:00-07:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/gyedu-blay-ambolley/713597?afflky=TheChapel",
+    "description": "with Supporting Talent: Orchestra Gold\nat The Chapel\nGenre: Afrobeats",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "713597"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
+    "title": "Marty O’Reilly",
+    "start": "2027-02-06T20:30:00-08:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/marty-oreilly/713193?afflky=TheChapel",
+    "description": "at The Chapel\nGenre: Alternative",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "713193"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
     "title": "Delicate Steve",
     "start": "2027-03-24T20:00:00-07:00",
     "end": null,
@@ -31,39 +53,6 @@
     "description": "at The Chapel\nGenre: Alternative",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "713887"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "Brainstory and Pearl & The Oysters",
-    "start": "2027-02-26T21:00:00-08:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/brainstory-and-pearl-and-the-oysters/712994?afflky=TheChapel",
-    "description": "Brainstory, Pearl & The Oysters\nat The Chapel\nGenre: Alternative",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "712994"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "The Felice Brothers",
-    "start": "2027-05-16T20:00:00-07:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/the-felice-brothers/712216?afflky=TheChapel",
-    "description": "at The Chapel\nGenre: Americana",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "712216"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "Private Event",
-    "start": "2026-12-08T20:00:00-08:00",
-    "end": null,
-    "url": "https://thechapelsf.com/private-events/",
-    "description": "at The Chapel\nGenre: Other Content",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": null
   },
   {
     "venue_key": "chapel",
@@ -163,5 +152,16 @@
     "description": "with Supporting Talent: Kelly McFarling\nat The Chapel\nGenre: Alternative",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "706760"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
+    "title": "The Lemon Twigs",
+    "start": "2026-12-31T21:00:00-08:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
+    "description": "with Supporting Talent: Tchotchke, DJ Matt Stout, Candle\nat The Chapel\nGenre: Alternative",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "707220"
   }
 ]
