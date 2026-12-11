@@ -2,6 +2,39 @@
   {
     "venue_key": "chapel",
     "venue_name": "The Chapel",
+    "title": "Heathen Axe",
+    "start": "2027-05-07T21:00:00-07:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/heathen-axe/714432?afflky=TheChapel",
+    "description": "at The Chapel\nGenre: Alternative",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "714432"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
+    "title": "JUSTB — K-POP RAVE 2027 | NORTH AMERICA TOUR",
+    "start": "2027-04-04T19:00:00-07:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/justb-k-pop-rave-2027-or-north-america-tour/713603?afflky=TheChapel",
+    "description": "JUSTB\nat The Chapel\nGenre: Pop",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "713603"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
+    "title": "Scientist",
+    "start": "2026-12-30T20:00:00-08:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/scientist/714434?afflky=TheChapel",
+    "description": "at The Chapel\nGenre: Reggae",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "714434"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
     "title": "Gyedu-Blay Ambolley",
     "start": "2027-04-03T21:00:00-07:00",
     "end": null,
@@ -20,39 +53,6 @@
     "description": "at The Chapel\nGenre: Alternative",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "713193"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "Delicate Steve",
-    "start": "2027-03-24T20:00:00-07:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/delicate-steve/712209?afflky=TheChapel",
-    "description": "at The Chapel\nGenre: Indie",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "712209"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "Robert Lester Folsom: Music and Dreams 50th Anniversary Tour",
-    "start": "2027-04-09T21:00:00-07:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/robert-lester-folsom-music-and-dreams-50th-anniversary-tour/712397?afflky=TheChapel",
-    "description": "Robert Lester Folsom\nwith Supporting Talent: Alex Amen\nat The Chapel\nGenre: Folk",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "712397"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "Gatta Morta",
-    "start": "2027-02-16T20:00:00-08:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/gatta-morta/713887?afflky=TheChapel",
-    "description": "at The Chapel\nGenre: Alternative",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "713887"
   },
   {
     "venue_key": "chapel",
@@ -156,12 +156,12 @@
   {
     "venue_key": "chapel",
     "venue_name": "The Chapel",
-    "title": "The Lemon Twigs",
-    "start": "2026-12-31T21:00:00-08:00",
+    "title": "Scientist",
+    "start": "2026-12-30T20:00:00-08:00",
     "end": null,
-    "url": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
-    "description": "with Supporting Talent: Tchotchke, DJ Matt Stout, Candle\nat The Chapel\nGenre: Alternative",
+    "url": "https://wl.seetickets.us/event/scientist/714434?afflky=TheChapel",
+    "description": "at The Chapel\nGenre: Reggae",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "707220"
+    "source_uid": "714434"
   }
 ]

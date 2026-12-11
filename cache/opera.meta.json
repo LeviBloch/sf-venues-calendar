@@ -1,5 +1,5 @@
 {
-  "last_error": "All extraction strategies failed for SF Opera at https://www.sfopera.com/calendar/. HTML=367465 bytes, JSON XHRs=9, all XHRs=52. Debug artifact: debug/opera.html",
-  "error_count": 363,
-  "last_attempt": "2026-12-09T14:24:01.385688-08:00"
+  "last_error": "All extraction strategies failed for SF Opera at https://www.sfopera.com/calendar/. HTML=367467 bytes, JSON XHRs=9, all XHRs=53. Debug artifact: debug/opera.html",
+  "error_count": 364,
+  "last_attempt": "2026-12-10T16:02:55.997671-08:00"
 }
