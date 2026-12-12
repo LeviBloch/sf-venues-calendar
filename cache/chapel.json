@@ -58,17 +58,6 @@
     "venue_key": "chapel",
     "venue_name": "The Chapel",
     "title": "Private Event",
-    "start": "2026-12-11T20:00:00-08:00",
-    "end": null,
-    "url": "https://thechapelsf.com/private-events/",
-    "description": "at The Chapel\nGenre: Other Content",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": null
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "Private Event",
     "start": "2026-12-12T20:00:00-08:00",
     "end": null,
     "url": "https://thechapelsf.com/private-events/",
@@ -163,5 +152,16 @@
     "description": "at The Chapel\nGenre: Reggae",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "714434"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
+    "title": "The Lemon Twigs",
+    "start": "2026-12-31T21:00:00-08:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
+    "description": "with Supporting Talent: Tchotchke, DJ Matt Stout, Candle\nat The Chapel\nGenre: Alternative",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "707220"
   }
 ]
