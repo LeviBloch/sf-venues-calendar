@@ -58,17 +58,6 @@
     "venue_key": "chapel",
     "venue_name": "The Chapel",
     "title": "Private Event",
-    "start": "2026-12-12T20:00:00-08:00",
-    "end": null,
-    "url": "https://thechapelsf.com/private-events/",
-    "description": "at The Chapel\nGenre: Other Content",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": null
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "Private Event",
     "start": "2026-12-15T20:00:00-08:00",
     "end": null,
     "url": "https://thechapelsf.com/private-events/",
@@ -163,5 +152,16 @@
     "description": "with Supporting Talent: Tchotchke, DJ Matt Stout, Candle\nat The Chapel\nGenre: Alternative",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "707220"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
+    "title": "The Dirty Dozen Brass Band",
+    "start": "2027-01-02T20:30:00-08:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/the-dirty-dozen-brass-band/712020?afflky=TheChapel",
+    "description": "at The Chapel\nGenre: Funk",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "712020"
   }
 ]
