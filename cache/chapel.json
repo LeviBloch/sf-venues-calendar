@@ -2,6 +2,17 @@
   {
     "venue_key": "chapel",
     "venue_name": "The Chapel",
+    "title": "Gwenifer Raymond",
+    "start": "2027-03-12T21:00:00-08:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/gwenifer-raymond/714536?afflky=TheChapel",
+    "description": "with Supporting Talent: Beefheart & McQuinn\nat The Chapel\nGenre: Alternative",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "714536"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
     "title": "Heathen Axe",
     "start": "2027-05-07T21:00:00-07:00",
     "end": null,
@@ -42,17 +53,6 @@
     "description": "with Supporting Talent: Orchestra Gold\nat The Chapel\nGenre: Afrobeats",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "713597"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "Marty O’Reilly",
-    "start": "2027-02-06T20:30:00-08:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/marty-oreilly/713193?afflky=TheChapel",
-    "description": "at The Chapel\nGenre: Alternative",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "713193"
   },
   {
     "venue_key": "chapel",
