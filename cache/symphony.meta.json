@@ -1,5 +1,5 @@
 {
-  "last_error": "All extraction strategies failed for SF Symphony at https://www.sfsymphony.org/Calendar. HTML=298380 bytes, JSON XHRs=14, all XHRs=100. Debug artifact: debug/symphony.html",
-  "error_count": 369,
-  "last_attempt": "2026-12-15T18:55:49.853944-08:00"
+  "last_error": "All extraction strategies failed for SF Symphony at https://www.sfsymphony.org/Calendar. HTML=298381 bytes, JSON XHRs=14, all XHRs=101. Debug artifact: debug/symphony.html",
+  "error_count": 370,
+  "last_attempt": "2026-12-16T09:56:28.988402-08:00"
 }
