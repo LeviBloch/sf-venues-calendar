@@ -1,5 +1,5 @@
 {
-  "last_error": "All extraction strategies failed for Audio at https://audiosf.com/. HTML=11877 bytes, JSON XHRs=0, all XHRs=26. Debug artifact: debug/audio.html",
-  "error_count": 368,
-  "last_attempt": "2026-12-14T19:34:01.341243-08:00"
+  "last_error": "All extraction strategies failed for Audio at https://audiosf.com/. HTML=11879 bytes, JSON XHRs=0, all XHRs=25. Debug artifact: debug/audio.html",
+  "error_count": 369,
+  "last_attempt": "2026-12-15T18:56:22.713809-08:00"
 }

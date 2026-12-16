@@ -2,6 +2,17 @@
   {
     "venue_key": "chapel",
     "venue_name": "The Chapel",
+    "title": "S. Carey",
+    "start": "2027-03-14T20:00:00-07:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/s-carey/713546?afflky=TheChapel",
+    "description": "with Supporting Talent: Hrishikesh Hirway\nat The Chapel\nGenre: Indie",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "713546"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
     "title": "Gwenifer Raymond",
     "start": "2027-03-12T21:00:00-08:00",
     "end": null,
@@ -42,17 +53,6 @@
     "description": "at The Chapel\nGenre: Reggae",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "714434"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "Gyedu-Blay Ambolley",
-    "start": "2027-04-03T21:00:00-07:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/gyedu-blay-ambolley/713597?afflky=TheChapel",
-    "description": "with Supporting Talent: Orchestra Gold\nat The Chapel\nGenre: Afrobeats",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "713597"
   },
   {
     "venue_key": "chapel",
@@ -149,7 +149,7 @@
     "start": "2026-12-31T21:00:00-08:00",
     "end": null,
     "url": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
-    "description": "with Supporting Talent: Tchotchke, DJ Matt Stout, Candle\nat The Chapel\nGenre: Alternative",
+    "description": "with Supporting Talent: Tchotchke, Candle, DJ Matt Stout\nat The Chapel\nGenre: Alternative",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "707220"
   },
