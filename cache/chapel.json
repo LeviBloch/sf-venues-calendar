@@ -2,6 +2,17 @@
   {
     "venue_key": "chapel",
     "venue_name": "The Chapel",
+    "title": "Mick Turner and Papa M",
+    "start": "2027-03-04T20:00:00-08:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/mick-turner-and-papa-m/714849?afflky=TheChapel",
+    "description": "Mick Turner, Papa M\nwith Supporting Talent: Josephine Foster\nat The Chapel\nGenre: Alternative",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "714849"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
     "title": "S. Carey",
     "start": "2027-03-14T20:00:00-07:00",
     "end": null,
@@ -42,17 +53,6 @@
     "description": "JUSTB\nat The Chapel\nGenre: Pop",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "713603"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
-    "title": "Scientist",
-    "start": "2026-12-30T20:00:00-08:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/scientist/714434?afflky=TheChapel",
-    "description": "at The Chapel\nGenre: Reggae",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "714434"
   },
   {
     "venue_key": "chapel",
