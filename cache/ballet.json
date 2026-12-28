@@ -2,17 +2,6 @@
   {
     "venue_key": "ballet",
     "venue_name": "SF Ballet",
-    "title": "Nutcracker",
-    "start": "2026-12-27T19:30:00-08:00",
-    "end": null,
-    "url": "https://www.sfballet.org/productions/nutcracker/5947/",
-    "description": "Sensory Friendly Performance\nDefault curtain: 7:30 PM — click through for exact showtimes.",
-    "location": "War Memorial Opera House, 301 Van Ness Ave, San Francisco, CA 94102",
-    "source_uid": "Nutcracker|2026-12-27"
-  },
-  {
-    "venue_key": "ballet",
-    "venue_name": "SF Ballet",
     "title": "2027 Opening Night Gala",
     "start": "2027-01-14T19:30:00-08:00",
     "end": null,
