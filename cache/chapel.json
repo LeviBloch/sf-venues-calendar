@@ -57,11 +57,11 @@
   {
     "venue_key": "chapel",
     "venue_name": "The Chapel",
-    "title": "Scientist",
+    "title": "CANCELED: Scientist",
     "start": "2026-12-30T20:00:00-08:00",
     "end": null,
-    "url": "https://wl.seetickets.us/event/scientist/714434?afflky=TheChapel",
-    "description": "at The Chapel\nGenre: Reggae",
+    "url": "https://wl.seetickets.us/event/canceled-scientist/714434?afflky=TheChapel",
+    "description": "Scientist\nat The Chapel\nGenre: Reggae",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "714434"
   },
@@ -72,7 +72,7 @@
     "start": "2026-12-31T21:00:00-08:00",
     "end": null,
     "url": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
-    "description": "with Supporting Talent: Tchotchke, Candle, DJ Matt Stout\nat The Chapel\nGenre: Alternative",
+    "description": "with Supporting Talent: Tchotchke, Candle, DJ Matt Stout, Visuals by Zack Rodell\nat The Chapel\nGenre: Alternative",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "707220"
   },
