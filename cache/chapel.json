@@ -57,17 +57,6 @@
   {
     "venue_key": "chapel",
     "venue_name": "The Chapel",
-    "title": "CANCELED: Scientist",
-    "start": "2026-12-30T20:00:00-08:00",
-    "end": null,
-    "url": "https://wl.seetickets.us/event/canceled-scientist/714434?afflky=TheChapel",
-    "description": "Scientist\nat The Chapel\nGenre: Reggae",
-    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
-    "source_uid": "714434"
-  },
-  {
-    "venue_key": "chapel",
-    "venue_name": "The Chapel",
     "title": "The Lemon Twigs",
     "start": "2026-12-31T21:00:00-08:00",
     "end": null,
@@ -163,5 +152,16 @@
     "description": "with Supporting Talent: Rainbow Girls\nat The Chapel\nGenre: Americana",
     "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
     "source_uid": "703540"
+  },
+  {
+    "venue_key": "chapel",
+    "venue_name": "The Chapel",
+    "title": "Pete Floyd",
+    "start": "2027-01-23T21:00:00-08:00",
+    "end": null,
+    "url": "https://wl.seetickets.us/event/pete-floyd/698706?afflky=TheChapel",
+    "description": "at The Chapel\nGenre: Tribute Act",
+    "location": "The Chapel, 777 Valencia St, San Francisco, CA 94110",
+    "source_uid": "698706"
   }
 ]
